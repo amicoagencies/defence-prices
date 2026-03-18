@@ -47,60 +47,48 @@ td
 	mso-rotate:0;}
 .xl65
 	{mso-style-parent:style0;
-	text-align:left;}
+	color:white;
+	font-size:10.0pt;
+	text-align:left;
+	border:.5pt solid windowtext;
+	background:#156082;
+	mso-pattern:black none;}
 .xl66
 	{mso-style-parent:style0;
-	font-size:10.0pt;
-	text-align:left;}
-.xl67
-	{mso-style-parent:style0;
+	color:white;
 	font-size:10.0pt;
 	mso-number-format:0;
-	text-align:left;}
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#156082;
+	mso-pattern:black none;}
+.xl67
+	{mso-style-parent:style0;
+	color:white;
+	font-size:10.0pt;
+	text-align:left;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#156082;
+	mso-pattern:black none;}
 .xl68
 	{mso-style-parent:style0;
 	font-size:10.0pt;
-	text-align:left;
-	border:.5pt solid windowtext;}
+	text-align:left;}
 .xl69
 	{mso-style-parent:style0;
-	mso-number-format:0;
-	text-align:left;}
+	font-size:10.0pt;
+	text-align:left;
+	border:.5pt solid windowtext;}
 .xl70
-	{mso-style-parent:style0;
-	color:white;
-	font-size:10.0pt;
-	text-align:left;
-	border:.5pt solid windowtext;
-	background:#156082;
-	mso-pattern:black none;}
-.xl71
-	{mso-style-parent:style0;
-	color:white;
-	font-size:10.0pt;
-	mso-number-format:0;
-	text-align:left;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
-	background:#156082;
-	mso-pattern:black none;}
-.xl72
-	{mso-style-parent:style0;
-	color:white;
-	font-size:10.0pt;
-	text-align:left;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
-	background:#156082;
-	mso-pattern:black none;}
-.xl73
 	{mso-style-parent:style0;
 	font-size:10.0pt;
 	mso-number-format:0;
 	text-align:left;
 	vertical-align:middle;
 	border:.5pt solid windowtext;}
-.xl74
+.xl71
 	{mso-style-parent:style0;
 	font-size:10.0pt;
 	text-align:left;
